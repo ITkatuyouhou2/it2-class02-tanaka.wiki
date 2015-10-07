@@ -1,9 +1,9 @@
 Welcome to the it2-class02-tanaka wiki!
-# Welcome to （チーム名）
+# Welcome to ITkatuyouhou2
 
 # メンバー
-- 29988777 多摩大郎
-- 29988666 聖　花子
+- 21211182 鈴木 周平
+- 21411175 
 - 29988555 永山　久
 
     Status API Training Shop Blog About Pricing 
