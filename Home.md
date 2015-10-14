@@ -1,4 +1,3 @@
-Welcome to the it2-class02-tanaka wiki!
 # Welcome to ITkatuyouhou2
 
 # メンバー
@@ -6,6 +5,4 @@ Welcome to the it2-class02-tanaka wiki!
 - 21411175 
 - 29988555 永山　久
 
-    Status API Training Shop Blog About Pricing 
-
-    © 2015 GitHub, Inc.
+    
