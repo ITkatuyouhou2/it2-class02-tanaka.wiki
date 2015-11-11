@@ -7,6 +7,7 @@ GitHubの頭の上やユーザー名がGitHubの上のあなたのユーザ名�
 （SATOIMO：リポジトリの最初の部分があなたのユーザー名と一致しない場合、正確に動作しないので、正しく取得することが出来ません。？）
 
 #2.GitHub for Windows using.
+（左から）ターミナル。Windows向け。Mac向け。私は知らない。
 
 #3.Clone the repository
 リポジトリのクローンを作成
