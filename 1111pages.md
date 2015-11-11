@@ -22,14 +22,23 @@ GitHubのデスクトップアプリが開いたら、プロジェクトを保�
 インデックスファイルを作成します。
 
 お好みのテキストエディタを持ってくるか、あなたのプロジェクトにindex.htmlファイルを追加します。
+
 index.html
+
 <!DOCTYPE html>
+
 <html>
+
 <body>
+
 <h1>Hello World</h1>
+
 <p>I'm hosted with GitHub Pages.</p>
+
 </body>
+
 </html>
+
 #5.Commit & sync(参加？と同期)
 リポジトリーに入る。コミットを変えて、同期ボタンを押してください。
 
